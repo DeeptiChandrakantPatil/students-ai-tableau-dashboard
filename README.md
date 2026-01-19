@@ -1,4 +1,6 @@
 # Students’ AI Usage & Academic Performance (Tableau Dashboard)
+![Dashboard Preview](images/dashboard_preview.png)
+
 
 ## Overview
 This project explores how students use AI tools and how AI adoption relates to academic performance improvement.
